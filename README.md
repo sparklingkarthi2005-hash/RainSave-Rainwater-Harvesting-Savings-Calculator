@@ -2,12 +2,6 @@
 
 A simple, responsive web app that shows households how much free water falls on their roof every year, how much money they can save by collecting it, and how long the rainwater harvesting system takes to pay for itself.
 
-**Live Demo:** https://<your-project-name>.vercel.app
-
-![Project preview](screenshot.png)
-
-> Add a screenshot of the app as `screenshot.png` in the project folder.
-
 ## Why this project?
 
 Water scarcity and tanker water costs are a real problem for many Indian households, while rain that falls on the roof simply flows away. People often don't know how much water they could collect or whether a rainwater harvesting system is worth the cost. RainSave turns roof area and rainfall into litres, rupees and years, so the decision becomes easy to understand.
